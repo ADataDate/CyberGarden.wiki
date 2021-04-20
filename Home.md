@@ -17,8 +17,8 @@ Welcome to the CyberGarden wiki!
 * Neopixel LEDs (Connected to Fiber Optics)
 
 ## Micro:bit 3 - https://makecode.microbit.org/_7TJVtzLhbAwd
--SOil Moisture Sensor ("SoilMoisture3")
--SOil Moisture Sensor ("SoilMoisture4")
+* Soil Moisture Sensor ("SoilMoisture3")
+* Soil Moisture Sensor ("SoilMoisture4")
 
 ## Micro:bit 4 - https://makecode.microbit.org/_HUx3xkh3sPYc
 * Soil Moisture Sensor ("SoilMoisture5")
