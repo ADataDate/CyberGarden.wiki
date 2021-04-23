@@ -28,3 +28,21 @@ Welcome to the CyberGarden wiki!
 ## Micro:bit 5 - https://makecode.microbit.org/_7V10qbRDqRvT
 * Receiver 
 
+
+
+
+###Python script to read serial data from the receiver micro:bit connected to the Raspberry Pi 3. Running this script on the raspberry pi will print each serial message received from each micro:bit sender connected to the micro:bit receiver. There are four total micro:bit senders. The data they each send is listed above. 
+
+
+`import serial`
+`serialport = serial.Serial("/dev/ttyACM0", 115200, timout=0.5)`
+
+`while 1:`
+  `items = serialport.readlines()`
+  `for item in items:`
+    `decoded = item.decode("utf-8")`
+    `string = decoded.split()`
+    `if len(string):`
+      `print(string[0])`
+
+To put the formatted serial data into a CSV file use the following script:
