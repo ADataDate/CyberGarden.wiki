@@ -38,11 +38,11 @@ serialport = serial.Serial("/dev/ttyACM0", 115200, timout=0.5)
 
 
 while 1:  
-  items = serialport.readlines()  
-  for item in items:  
-    decoded = item.decode("utf-8")  
-    string = decoded.split()  
-    if len(string):  
-      print(string[0])  
+&nbsp;&nbsp;&nbsp;&nbsp; items = serialport.readlines()  
+&nbsp;&nbsp;&nbsp;&nbsp; for item in items:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; decoded = item.decode("utf-8")  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; string = decoded.split()  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if len(string):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; print(string[0])  
 
 To put the formatted serial data into a CSV file use the following script:  
