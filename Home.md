@@ -2,7 +2,7 @@ Welcome to the CyberGarden wiki!
 
 # Custom Cyber Garden MakeCode Extension - https://github.com/ADataDate/pxt-cybergarden
 
-## Micro:bit 1 - https://makecode.microbit.org/_9EYM7E08KWyA
+## Micro:bit 1 - https://makecode.microbit.org/_5YzEjcbdLXML
 * CCS811 Air Quality Sensor ("TVOC", "eCO2")
 * BME280 Environmental Sensor ("HUM", "PRES", "TEMP")
 * ALS-PT19 Analog Light Sensor ("LIT")
