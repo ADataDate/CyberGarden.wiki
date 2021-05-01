@@ -1,19 +1,19 @@
 Welcome to the CyberGarden wiki!
 
-# Custom Cyber Garden MakeCode Extension - https://github.com/ADataDate/pxt-cybergarden
+# Custom Cyber Garden MakeCode Extension -https://makecode.microbit.org/_5JiX10VbbCX8
 
 ## Micro:bit 1 - https://makecode.microbit.org/_4CRLWE2F9Hw5
 * CCS811 Air Quality Sensor ("TVOC", "eCO2")
 * BME280 Environmental Sensor ("HUM", "PRES", "TEMP")
 * ALS-PT19 Analog Light Sensor ("LIT")
 * Soil Moisture Sensor (SM1)
-* Distance Sensor ("DIST")
 * Neopixel LEDs
 
 ## Micro:bit 2 - https://makecode.microbit.org/_29sU22DCm5pJ
 * Soil Moisture Sensor ("SM2")
-* Microphone ("MIC") 
+* Microphone ("AUD") 
 * Spectrum Analyzer 
+* Distance Sensor ("DIST")
 * Neopixel LEDs (Connected to Fiber Optics)
 
 ## Micro:bit 3 - https://makecode.microbit.org/_7TJVtzLhbAwd
