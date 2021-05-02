@@ -9,7 +9,7 @@ Welcome to the CyberGarden wiki!
 * Soil Moisture Sensor (SM1)
 * Neopixel LEDs
 
-## Micro:bit 2 - https://makecode.microbit.org/_29sU22DCm5pJ
+## Micro:bit 2 - https://makecode.microbit.org/_5Ur5as7se6zx
 * Soil Moisture Sensor ("SM2")
 * Microphone ("AUD") 
 * Spectrum Analyzer 
