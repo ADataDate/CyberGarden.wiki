@@ -13,12 +13,11 @@ Welcome to the CyberGarden wiki!
 * Soil Moisture Sensor ("SM2")
 * Microphone ("AUD") 
 * Spectrum Analyzer 
-* Distance Sensor ("DIST")
 * Neopixel LEDs (Connected to Fiber Optics)
 
-## Micro:bit 3 - https://makecode.microbit.org/_7TJVtzLhbAwd
+## Micro:bit 3 -https://makecode.microbit.org/_E3hHXj42oHu8
 * Soil Moisture Sensor ("SM3")
-* Soil Moisture Sensor ("SM4")
+* Distance Sensor (DIST)
 
 ## Micro:bit 4 - https://makecode.microbit.org/_HUx3xkh3sPYc
 * Soil Moisture Sensor ("SM5")
